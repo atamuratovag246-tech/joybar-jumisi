@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="san tabiw."/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-20 11:19:29 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAyOjU1OjQyICI7MjMyMw=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMjA7IjExOjE5OjI5ICI7NzsyNDM3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="jasirinSan, san, urinis" type="Integer" array="False" size=""/>
+            <assign variable="urinis" expression="1"/>
+            <assign variable="jasirinSan" expression="26"/>
+            <output expression="&quot;Sandi tap (1-100): &quot;" newline="True"/>
+            <input variable="san"/>
+            <while expression="san!=jasirinSan and urinis &lt; 7">
+                <assign variable="urinis" expression="urinis+1"/>
+                <if expression="jasirinSan&gt;san">
+                    <then>
+                        <output expression="&quot;ulken san ayt&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;kishi san ayt&quot;" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;sandi tap(1-100)&quot;" newline="True"/>
+                <input variable="san"/>
+                <output expression="&quot;urinis:&quot;&amp;urinis" newline="True"/>
+            </while>
+            <if expression="san == jasirinSan">
+                <then>
+                    <output expression="&quot;taptin!&quot;&amp;jasirinSan" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;utildin&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
